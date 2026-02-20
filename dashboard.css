@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInZoom {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.top-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 60px;
+  background-color: #dd551b;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.8s ease-in-out;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  gap: 10px;
+}
+
+.top-header {  
+  font-weight: bold;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.top-header img{
+  margin-top: -5px;
+  width: 90px; 
+  height: 70px;
+}
+.top-header .logo {
+  margin-bottom: 8px;
+  margin-left: -25px;
+  height: 50px; 
+  width: 150px;
+  filter: invert(1);
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: -15px;
+}
+
+.header-buttons button {
+  background: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  padding: 5px 10px;
+  font-weight: 600;
+}
+
+.header-buttons button:hover {
+  color: whitesmoke;
+}
+
+.main-content {
+  position: relative;
+  height: auto;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 200px;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  animation: slideUp 1.2s ease;
+}
+
+.main-content h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #dd551b;
+}
